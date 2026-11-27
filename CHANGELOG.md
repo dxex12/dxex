@@ -5,6 +5,20 @@ All notable changes to **DXEX** (DirectX Extended) will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.13.0] - 2026-11-28
+
+### Added
+- Added 64-bit Direct3D 11 to Direct3D 12 support for *Skyrim Special Edition*.
+
+### Fixed
+- Fixed *Fallout: New Vegas* crashes.
+- Fixed game hang and input device hang.
+
+### Stability
+- Smoother frame pacing.
+
+---
+
 ## [0.12.0] - 2026-11-16
 
 ### Remarks

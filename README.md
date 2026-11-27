@@ -79,9 +79,13 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 
 ## 🗺️ Roadmap & Planned Features
 
-* **DXEX11 Core**: Direct3D 11 to Direct3D 12 translation engine preview.
-* **Enhanced State Deduplication**: Extended PSO state grouping for reduced memory overhead in heavily modded titles.
-* **DXVK-like Configuration Options**: Extended runtime configuration profiles for legacy mod frameworks (ENB, ReShade, SKSE).
+* ✅ **DX9 to DX12 (Initial Support)**:
+  - [x] *Skyrim (Legendary Edition)*
+  - [x] *Fallout: New Vegas*
+* **DX11 to DX12 (In Progress)**:
+  - [x] *Skyrim Special Edition*
+  - [ ] *Fallout 4*
+* 🔮 **Future Goals**: More DX9/DX11 titles, improved CPU/GPU performance, better memory management, modern graphics features, and hardware stability.
 
 ---
 
