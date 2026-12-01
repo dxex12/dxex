@@ -53,7 +53,7 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 +---------------------------------------------------------------------------------+
 |                         DXEX Direct3D 12 Core Engine                            |
 |  - Native DXBC/DXIL pipeline state compilation                                  |
-|  - D3D12MA (D3D12 Memory Allocator) high-efficiency VRAM suballocation          |
+|  - High-efficiency VRAM memory suballocation                                    |
 |  - Persistent disk pipeline state & shader cache (.dxexcache)                   |
 |  - Native DXGI Presentation (IDXGISwapChain3/4)                                 |
 +---------------------------------------------------------------------------------+
@@ -82,9 +82,14 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 * ✅ **DX9 to DX12 (Initial Support)**:
   - [x] *Skyrim (Legendary Edition)*
   - [x] *Fallout: New Vegas*
+  - [x] *Resident Evil 6*
+  - [x] *The Elder Scrolls IV: Oblivion*
+  - [x] *Fallout 3*
 * **DX11 to DX12 (In Progress)**:
   - [x] *Skyrim Special Edition*
-  - [ ] *Fallout 4*
+  - [x] *Fallout 4*
+* **Release Milestones**:
+  - [ ] *Stable Release 1.0.0*
 * 🔮 **Future Goals**: More DX9/DX11 titles, improved CPU/GPU performance, better memory management, modern graphics features, and hardware stability.
 
 ---
@@ -115,7 +120,7 @@ To help us diagnose and fix issues quickly, please provide:
 ## 🚀 Key Architectural Advantages
 
 * **D3D12 Native**: DXEX targets Microsoft Direct3D 12 natively.
-* **D3D12 Memory Allocator (D3D12MA)**: Suballocates memory pools to eliminate driver hitching and VRAM thrashing.
+* **High-Efficiency Memory Suballocation**: Suballocates memory pools to eliminate driver hitching and VRAM thrashing.
 * **Asynchronous Pipeline Disk Cache (`.dxexcache`)**: Saves converted pipelines to disk to guarantee smooth, stutter-free frame delivery across repeat sessions.
 * **Native DXGI SwapChain Integration**: Employs borderless and exclusive fullscreen presentation directly through system `IDXGISwapChain3` / `IDXGISwapChain4` interfaces.
 
@@ -137,9 +142,3 @@ To help us diagnose and fix issues quickly, please provide:
 * **Patreon**: [RohitDev on Patreon](https://www.patreon.com/RohitDev)
 * **LinkTree**: [RohitDev on LinkTree](https://linktr.ee/rohitdev1)
 * **Feedback & Support**: Please use the [GitHub Issues](../../issues) tab for bug reports, logs, and compatibility testing feedback.
-
----
-
-## 🔍 SEO & Discovery Keywords
-
-`DXEX` `DirectX Extended` `DXEX12` `Direct3D 9 to Direct3D 12` `Direct3D 11 to Direct3D 12` `D3D9 to D3D12` `D3D11 to D3D12` `DX9 to DX12` `DX11 to DX12` `DirectX 9 to DirectX 12 Translation Layer` `DirectX 11 to DirectX 12 Translation Layer` `D3D9On12` `D3D11On12` `DX9On12` `DX11On12` `Direct3D 12 Translation Layer` `DirectX 12 Wrapper` `DirectX 12 Compatibility Layer` `Direct3D 12 Proxy DLL` `d3d9.dll replacement` `d3d11.dll replacement` `D3D12 Memory Allocator` `D3D12MA` `Skyrim LE D3D12` `DirectX Bytecode Converter` `DXSO to DXBC` `GPU Graphics API Translation` `Windows 10 Gaming` `Windows 11 Gaming` `High Performance Graphics Translation` `DirectX Extended Issue Tracker`
