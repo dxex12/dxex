@@ -6,7 +6,7 @@
 [![Target API: Direct3D 12](https://img.shields.io/badge/Target%20API-Direct3D%2012-orange.svg)](https://github.com)
 
 <p align="center">
-  <img src="dx9&dx11-to-dx12.png" alt="DX9 & DX11 to DX12" width="600" />
+  <img src="dx9-dx10-dx11-to-dx12.png" alt="DX9, DX10 & DX11 to DX12" width="600" />
 </p>
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/rohitdev)
@@ -19,10 +19,6 @@
    <a href="https://www.patreon.com/RohitDev"><img src="https://img1.wsimg.com/isteam/ip/e2d51209-09c9-44ec-b3b9-60940e888431/Patreon%20logo%202023.png" alt="Join on Patreon" width="300" height /></a>
 </p>
 
-
-### 💖 Support the Project on Patreon
-Support ongoing development, game compatibility testing, and bug fixes:  
-👉 **[Join our Patreon & Read the Debut v0.3.0 Post](https://www.patreon.com/RohitDev/posts/introducing-dxex-171326940?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)**
 
 ---
 
@@ -40,21 +36,19 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 ```
 +---------------------------------------------------------------------------------+
 |                       Game Application (x86 / x64)                              |
-|               (e.g., Skyrim LE, New Vegas, Fallout 4, GTA V)                    |
+|       (e.g., Skyrim LE, Fallout: New Vegas, Crysis, Skyrim SE, Fallout 4)       |
 +---------------------------------------------------------------------------------+
-                         |                               |
-                         v                               v
-            +-------------------------+     +-------------------------+
-            |  DXEX9 (D3D9 → D3D12)   |     |  DXEX11 (D3D11 → D3D12) |
-            |  Direct3D 9 Translation |     | Direct3D 11 Translation |
-            +-------------------------+     +-------------------------+
-                         \                               /
-                          v                             v
+             |                           |                           |
+             v                           v                           v
++-------------------------+ +-------------------------+ +-------------------------+
+|      D3D9 → D3D12       | |      D3D10 → D3D12      | |      D3D11 → D3D12      |
+| Direct3D 9 Translation  | | Direct3D 10 Translation | | Direct3D 11 Translation |
++-------------------------+ +-------------------------+ +-------------------------+
+              \                          |                          /
+               v                         v                         v
 +---------------------------------------------------------------------------------+
 |                         DXEX Direct3D 12 Core Engine                            |
 |  - Native DXBC/DXIL pipeline state compilation                                  |
-|  - High-efficiency VRAM memory suballocation                                    |
-|  - Persistent disk pipeline state & shader cache (.dxexcache)                   |
 |  - Native DXGI Presentation (IDXGISwapChain3/4)                                 |
 +---------------------------------------------------------------------------------+
                                       |
@@ -65,12 +59,17 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 +---------------------------------------------------------------------------------+
 ```
 
-### 1. DXEX9 (Direct3D 9 to Direct3D 12)
+### 1. Direct3D 9 to Direct3D 12
 * Direct translation of D3D9/D3D9Ex draw submission, state management, and textures.
 * On-the-fly D3D9 shader bytecode (DXSO) to Direct3D 12 DXBC container translation.
 * Fixes common D3D9 limitations: modern VRAM addressing, alpha-test specialization, depth bias correction, and elimination of 32-bit RAM address space crashes.
 
-### 2. DXEX11 (Direct3D 11 to Direct3D 12)
+### 2. Direct3D 10 to Direct3D 12
+* Direct translation of Direct3D 10 / 10.1 rendering devices, pipeline state objects, and resource views to D3D12.
+* Native DXBC shader execution, automated resource barrier management, and unified DXGI swapchain integration.
+* Modernizes classic DX10 titles with enhanced frame pacing, variable refresh rate, and hardware-accelerated presentation.
+
+### 3. Direct3D 11 to Direct3D 12
 * High-throughput translation of Direct3D 11 rendering contexts to D3D12 command lists.
 * Multi-threaded command recording, resource barrier management, and modern descriptor heap pooling.
 * Unlocks D3D12 features such as enhanced frame pacing, variable refresh rate, and hardware-accelerated presentation for DX11 titles.
@@ -85,12 +84,14 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
   - [x] *Resident Evil 6*
   - [x] *The Elder Scrolls IV: Oblivion*
   - [x] *Fallout 3*
-* **DX11 to DX12 (In Progress)**:
+* ✅ **DX10 to DX12 (Initial Support)**:
+  - [x] *Crysis*
+* ✅ **DX11 to DX12 (Initial Support)**:
   - [x] *Skyrim Special Edition*
   - [x] *Fallout 4*
-* **Release Milestones**:
+* **Release Milestones (In Progress)**:
   - [ ] *Stable Release 1.0.0*
-* 🔮 **Future Goals**: More DX9/DX11 titles, improved CPU/GPU performance, better memory management, modern graphics features, and hardware stability.
+* 🔮 **Future Goals**: More DX9/DX10/DX11 titles, improved CPU/GPU performance, better memory management, modern graphics features, and hardware stability.
 
 ---
 
@@ -107,22 +108,13 @@ Use the [GitHub Issues tab](../../issues) to report bugs, visual artifacts, cras
 ### What to Include in a Report
 To help us diagnose and fix issues quickly, please provide:
 1. **Game Title & Edition**: (e.g., *The Elder Scrolls V: Skyrim (Legendary Edition) v1.9.32.0.8*)
-2. **Translation Layer Used**: `DXEX9` (D3D9 → D3D12) or `DXEX11` (D3D11 → D3D12)
+2. **Translation Layer Used**: `D3D9 → D3D12`, `D3D10 → D3D12`, or `D3D11 → D3D12`
 3. **Hardware & OS Specifications**:
    * **GPU**: (e.g., NVIDIA GeForce RTX 3080 / AMD Radeon RX 6800 XT / Intel Arc A770)
    * **Driver Version**: (e.g., NVIDIA 555.85)
    * **Operating System**: (e.g., Windows 10 22H2 / Windows 11 23H2 64-bit)
 4. **Log Files**: Attach `dxex.log` and the game-specific log (e.g., `TESV_d3d9.log`).
 5. **Screenshots or Clips**: Visual comparisons showing the artifact.
-
----
-
-## 🚀 Key Architectural Advantages
-
-* **D3D12 Native**: DXEX targets Microsoft Direct3D 12 natively.
-* **High-Efficiency Memory Suballocation**: Suballocates memory pools to eliminate driver hitching and VRAM thrashing.
-* **Asynchronous Pipeline Disk Cache (`.dxexcache`)**: Saves converted pipelines to disk to guarantee smooth, stutter-free frame delivery across repeat sessions.
-* **Native DXGI SwapChain Integration**: Employs borderless and exclusive fullscreen presentation directly through system `IDXGISwapChain3` / `IDXGISwapChain4` interfaces.
 
 ---
 
