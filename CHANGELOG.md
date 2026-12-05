@@ -5,6 +5,18 @@ All notable changes to **DXEX** (DirectX Extended) will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.16.0] - 2026-12-05
+
+### Added
+- **HUD**: Added a Process VAS (Virtual Address Space) meter (`Process VAS` and `VAS split`) to the `memory` / `full` HUD overlay.
+- **D3D11**: Added `d3d11.cachedDynamicResources` support in D3D11 and `[d3d11]` in `dxex.ini` (`v`, `i`, `c`, `r`, `a`) to place dynamic resources in CPU-cached system memory.
+
+### Fixed
+- **Skyrim LE**: Fixed game and PC hangs on loading screens.
+- **D3D11**: Fixed HUD visibility during D3D11 swapchain presentation.
+
+---
+
 ## [0.15.0] - 2026-12-03
 
 ### Added
