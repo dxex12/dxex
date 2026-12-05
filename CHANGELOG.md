@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - **Skyrim LE**: Fixed game and PC hangs on loading screens.
 - **D3D11**: Fixed HUD visibility during D3D11 swapchain presentation.
+- ***Overall**: Stability
 
 ---
 
