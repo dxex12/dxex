@@ -1,0 +1,24 @@
+# Supported Games — DXEX Compatibility List
+
+This document tracks the games officially supported or under active development in **DXEX** (DirectX Extended).
+
+| Game | API |
+| :--- | :--- |
+| *The Elder Scrolls V: Skyrim (Legendary Edition)* | D3D9 |
+| *Fallout: New Vegas* | D3D9 |
+| *Resident Evil 6* | D3D9 |
+| *Skyrim Special Edition* | D3D11 (64-bit) |
+| *The Elder Scrolls IV: Oblivion* | D3D9 |
+| *Fallout 3* | D3D9 |
+| *Fallout 4* | D3D11 (64-bit) |
+| *Crysis* (*Crysis 1*) | D3D10 |
+| *Arkham Knight* | D3D11 |
+| *Arkham Origins* | D3D11 (32-bit) |
+
+---
+
+## Compatibility Reporting
+
+Want to report compatibility status (`Playable`, `Ingame`, `Menu`, or `Crash`), bugs, or regressions for a title?
+- See the reporting guidelines in [README.md](README.md).
+- Open a report in the [GitHub Issues](../../issues) tab with `dxex.log` and your GPU/driver details.

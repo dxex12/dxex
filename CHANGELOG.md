@@ -5,6 +5,31 @@ All notable changes to **DXEX** (DirectX Extended) will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.17.0] - 2026-12-18
+
+### Added
+- **DXIL Shaders**: Added DXIL shader support.
+- **New Games**:
+  - Added support for *Arkham Knight*.
+  - Added support for *Arkham Origins*.
+
+### Fixed
+- Fixed FPS drops.
+
+### Performance
+- Reduced CPU usage.
+- Reduced memory usage.
+- Improved and stabilized FPS.
+
+---
+
+## [0.16.1-ds]
+
+### Added
+- **Skyrim LE**: DirectStorage build for *Skyrim LE*.
+
+---
+
 ## [0.16.0] - 2026-12-05
 
 ### Added
