@@ -25,7 +25,8 @@
 > [!IMPORTANT]
 > **Repository Purpose & Licensing Notice**:  
 > This repository is the **official public issue tracker, compatibility database, and release distribution portal** for the DXEX project.  
-> **DXEX is proprietary software and remains closed source.** Source code is not hosted in this repository, and pull requests containing code changes will not be accepted.
+> **DXEX is proprietary software and remains closed source.** Source code is not hosted in this repository, and pull requests containing code changes will not be accepted.  
+> **Know a game that works?** Make a pull request to the [Games List](GAMES.md).
 
 ---
 
@@ -81,11 +82,6 @@ DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-
 * ✅ **DX9 to DX12 (Initial Support)**:
   - [x] *Skyrim (Legendary Edition)*
   - [x] *Fallout: New Vegas*
-  - [x] *Resident Evil 6*
-  - [x] *The Elder Scrolls IV: Oblivion*
-  - [x] *Fallout 3*
-* ✅ **DX10 to DX12 (Initial Support)**:
-  - [x] *Crysis*
 * ✅ **DX11 to DX12 (Initial Support)**:
   - [x] *Skyrim Special Edition*
   - [x] *Fallout 4*
