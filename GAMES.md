@@ -4,9 +4,10 @@ This document tracks the games officially supported or under active development 
 
 | Game | API |
 | :--- | :--- |
-| *Batman: Arkham Knight* | D3D11 |
+| *Batman: Arkham Knight* | D3D11 (64-bit) |
 | *Batman: Arkham Origins* | D3D11 (32-bit) |
-| *Crysis* (*Crysis 1*) | D3D10 |
+| *Crysis* (*Crysis 1*) | D3D10 (64-bit) |
+| *Dead Space 3* | D3D9 |
 | *Fallout 3* | D3D9 |
 | *Fallout 4* | D3D11 (64-bit) |
 | *Fallout: New Vegas* | D3D9 |
