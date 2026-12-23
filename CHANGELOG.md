@@ -5,6 +5,46 @@ All notable changes to **DXEX** (DirectX Extended) will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.18.0] - 2026-12-23
+
+### Remarks
+- **ReShade / ENB Setup Notes**:
+  - **D3D9**: While setting up ReShade, select **DirectX 10/11/12** instead of DirectX 9.
+  - **D3D10 / D3D11**: First run ReShade setup, then rename ReShade's `dxgi.dll` to `d3d12.dll`.
+  - **ENB**: Set `enb = true` in `dxex.ini` and use DXEX's `d3d11.dll` as the proxy in `enblocal.ini`.
+
+### Added
+- **ENB Support**:
+  - Added ENB support for *Skyrim Special Edition*.
+  - Added ENB support for *Fallout 4*.
+- **ReShade**: Added ReShade support.
+- **MSAA (D3D11)**: Added MSAA support for the D3D11 path.
+- **New Games**:
+  - **D3D9**:
+    - *Prince of Persia: The Two Thrones*
+    - *Prince of Persia: Warrior Within*
+    - *Resident Evil: Revelations*
+    - *Resident Evil: Revelations 2*
+    - *Batman: Arkham Asylum*
+    - *Batman: Arkham City*
+  - **D3D11**:
+    - *Metal Gear Solid V: The Phantom Pain*
+    - *Just Cause 4*
+    - *Batman: Arkham City* (32-bit)
+
+### Stability
+- Fixed some crashes.
+- Improve Stability.
+
+### Removed
+- Removed non-working `dxex.ini` `[d3d9]` options: `speedHack`, `occlusionQueries`, and `occlusionQueriesFilter`.
+
+### Performance
+- Reduced CPU usage.
+- Increased FPS and smoother frame pacing.
+
+---
+
 ## [0.17.0] - 2026-12-19
 
 ### Added
