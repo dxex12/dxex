@@ -1,132 +1,56 @@
 # DXEX — DirectX Extended
 
+[![Website](https://img.shields.io/badge/Website-dxex12.github.io-e0a84e.svg)](https://dxex12.github.io/)
 [![License: Proprietary / Closed Source](https://img.shields.io/badge/License-Proprietary%20%2F%20Closed%20Source-red.svg)](LICENSE)
-[![Status: Active Development](https://img.shields.io/badge/Status-Active%20Development-brightgreen.svg)](https://github.com)
-[![Platform: Windows 10 / 11](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue.svg)](https://github.com)
-[![Target API: Direct3D 12](https://img.shields.io/badge/Target%20API-Direct3D%2012-orange.svg)](https://github.com)
+[![Status: Active Development](https://img.shields.io/badge/Status-Active%20Development-brightgreen.svg)](https://github.com/dxex12/dxex)
+[![Platform: Windows 10 / 11](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue.svg)](https://github.com/dxex12/dxex)
+[![Target API: Direct3D 12](https://img.shields.io/badge/Target%20API-Direct3D%2012-orange.svg)](https://github.com/dxex12/dxex)
+[![Views](https://hits.sh/github.com/dxex12/dxex.svg?label=Views&color=e0a84e)](https://hits.sh/github.com/dxex12/dxex/)
 
 <p align="center">
   <img src="dx9-dx10-dx11-to-dx12.png" alt="DX9, DX10 & DX11 to DX12" width="600" />
 </p>
 
+**DXEX** (**DirectX Extended**) translates **Direct3D 9, 10 & 11** directly to **native Direct3D 12** on Windows. Developed by **Rohit Kumar**.
+
+**Official Website:** [dxex12.github.io](https://dxex12.github.io/) — downloads, setup guides, tested games, and release notes.
+
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/rohitdev)
-
-**DXEX** (standing for **Direct X Extended**) is a high-performance graphics translation layer suite designed to translate legacy and modern Microsoft DirectX graphics APIs directly to **native Direct3D 12 (D3D12)** on Windows. Developed and maintained by **Rohit Kumar**.
-
----
-<p align="center">
-   <a href="https://discord.gg/TyyDD3C7wQ"><img src="https://files.kick.com/images/channel-links/194199/image/conversion/eb3c378e-8c8a-4d42-9396-a2d12b8832fd-image.webp" alt="Join on discord" width="300" height /></a>
-   <a href="https://www.patreon.com/RohitDev"><img src="https://img1.wsimg.com/isteam/ip/e2d51209-09c9-44ec-b3b9-60940e888431/Patreon%20logo%202023.png" alt="Join on Patreon" width="300" height /></a>
-</p>
-
 
 ---
 
 > [!IMPORTANT]
-> **Repository Purpose & Licensing Notice**:  
-> This repository is the **official public issue tracker, compatibility database, and release distribution portal** for the DXEX project.  
-> **DXEX is proprietary software and remains closed source.** Source code is not hosted in this repository, and pull requests containing code changes will not be accepted.  
-> **Know a game that works?** Make a pull request to the [Games List](GAMES.md).
+> This repository is the **official public issue tracker, compatibility database, and release distribution portal** for DXEX.  
+> **Know a game that works?** Open a pull request to the [Games List](GAMES.md).
 
 ---
 
-## 🎯 Scope & Capabilities
+## Capabilities
 
-DXEX bridges classic and modern PC titles to the Direct3D 12 runtime with ultra-low CPU overhead, modern memory management, and stutter-free shader caching:
+- **D3D9 → D3D12**: Draw/state/texture translation, on-the-fly DXSO-to-DXBC shader translation, modern VRAM addressing, and 32-bit RAM crash mitigation.
+- **D3D10 → D3D12**: Direct3D 10 / 10.1 devices, native DXBC shaders, automated resource barriers, and unified DXGI presentation.
+- **D3D11 → D3D12**: Multi-threaded command recording, descriptor heap pooling, improved frame pacing, and VRR support.
 
-```
-+---------------------------------------------------------------------------------+
-|                       Game Application (x86 / x64)                              |
-|       (e.g., Skyrim LE, Fallout: New Vegas, Crysis, Skyrim SE, Fallout 4)       |
-+---------------------------------------------------------------------------------+
-             |                           |                           |
-             v                           v                           v
-+-------------------------+ +-------------------------+ +-------------------------+
-|      D3D9 → D3D12       | |      D3D10 → D3D12      | |      D3D11 → D3D12      |
-| Direct3D 9 Translation  | | Direct3D 10 Translation | | Direct3D 11 Translation |
-+-------------------------+ +-------------------------+ +-------------------------+
-              \                          |                          /
-               v                         v                         v
-+---------------------------------------------------------------------------------+
-|                         DXEX Direct3D 12 Core Engine                            |
-|  - Native DXBC/DXIL pipeline state compilation                                  |
-|  - Native DXGI Presentation (IDXGISwapChain3/4)                                 |
-+---------------------------------------------------------------------------------+
-                                      |
-                                      v
-+---------------------------------------------------------------------------------+
-|                     Direct3D 12 Hardware Driver & GPU                           |
-|                         (NVIDIA / AMD / Intel)                                  |
-+---------------------------------------------------------------------------------+
-```
+## Roadmap
 
-### 1. Direct3D 9 to Direct3D 12
-* Direct translation of D3D9/D3D9Ex draw submission, state management, and textures.
-* On-the-fly D3D9 shader bytecode (DXSO) to Direct3D 12 DXBC container translation.
-* Fixes common D3D9 limitations: modern VRAM addressing, alpha-test specialization, depth bias correction, and elimination of 32-bit RAM address space crashes.
+- ✅ Initial DX9 → DX12 support (*Skyrim LE*, *Fallout: New Vegas*)
+- ✅ Initial DX11 → DX12 support (*Skyrim SE*, *Fallout 4*)
+- 🚧 Stable Release `1.0.0`, broader game compatibility, performance, and stability
 
-### 2. Direct3D 10 to Direct3D 12
-* Direct translation of Direct3D 10 / 10.1 rendering devices, pipeline state objects, and resource views to D3D12.
-* Native DXBC shader execution, automated resource barrier management, and unified DXGI swapchain integration.
-* Modernizes classic DX10 titles with enhanced frame pacing, variable refresh rate, and hardware-accelerated presentation.
+## Reporting Issues
 
-### 3. Direct3D 11 to Direct3D 12
-* High-throughput translation of Direct3D 11 rendering contexts to D3D12 command lists.
-* Multi-threaded command recording, resource barrier management, and modern descriptor heap pooling.
-* Unlocks D3D12 features such as enhanced frame pacing, variable refresh rate, and hardware-accelerated presentation for DX11 titles.
+Open a report in [GitHub Issues](../../issues) with:
+- Game title, edition, and translation layer (`D3D9`, `D3D10`, or `D3D11 → D3D12`)
+- GPU, driver version, and Windows version
+- `dxex.log` (and game-specific log if available) plus screenshots for visual bugs
+
+## Links
+
+- **Website:** [dxex12.github.io](https://dxex12.github.io/)
+- **Discord:** [discord.gg/TyyDD3C7wQ](https://discord.gg/TyyDD3C7wQ)
+- **Patreon:** [patreon.com/RohitDev](https://www.patreon.com/RohitDev)
+- **Linktree:** [linktr.ee/rohitdev1](https://linktr.ee/rohitdev1)
 
 ---
 
-## 🗺️ Roadmap & Planned Features
-
-* ✅ **DX9 to DX12 (Initial Support)**:
-  - [x] *Skyrim (Legendary Edition)*
-  - [x] *Fallout: New Vegas*
-* ✅ **DX11 to DX12 (Initial Support)**:
-  - [x] *Skyrim Special Edition*
-  - [x] *Fallout 4*
-* **Release Milestones (In Progress)**:
-  - [ ] *Stable Release 1.0.0*
-* 🔮 **Future Goals**: More DX9/DX10/DX11 titles, improved CPU/GPU performance, better memory management, modern graphics features, and hardware stability.
-
----
-
-## 🐛 Submitting Issues & Compatibility Reports
-
-Use the [GitHub Issues tab](../../issues) to report bugs, visual artifacts, crashes, or performance regressions.
-
-### Issue Categories
-* **Crash Reports**: Game crashes on launch, during scene transitions, or during specific draw calls.
-* **Graphical Glitches**: Flickering textures, z-fighting on floor decals/mats, transparency sorting issues, or missing shadows/lighting.
-* **Compatibility Reports**: Let us know whether a game runs (`Playable`, `Ingame`, `Menu`, or `Crash`).
-* **Feature Requests & Suggestions**: Configuration options, frame limiters, or vendor spoofing controls.
-
-### What to Include in a Report
-To help us diagnose and fix issues quickly, please provide:
-1. **Game Title & Edition**: (e.g., *The Elder Scrolls V: Skyrim (Legendary Edition) v1.9.32.0.8*)
-2. **Translation Layer Used**: `D3D9 → D3D12`, `D3D10 → D3D12`, or `D3D11 → D3D12`
-3. **Hardware & OS Specifications**:
-   * **GPU**: (e.g., NVIDIA GeForce RTX 3080 / AMD Radeon RX 6800 XT / Intel Arc A770)
-   * **Driver Version**: (e.g., NVIDIA 555.85)
-   * **Operating System**: (e.g., Windows 10 22H2 / Windows 11 23H2 64-bit)
-4. **Log Files**: Attach `dxex.log` and the game-specific log (e.g., `TESV_d3d9.log`).
-5. **Screenshots or Clips**: Visual comparisons showing the artifact.
-
----
-
-## ⚖️ Legal Disclaimer & Trademarks
-
-* **Non-Affiliation**: DXEX is an independent, third-party software project and is **not** affiliated, associated, authorized, endorsed by, or in any way officially connected with **Microsoft Corporation**, or any of its subsidiaries or affiliates. The official Microsoft website can be found at [https://www.microsoft.com](https://www.microsoft.com).
-* **Trademarks**: "DirectX", "Direct3D", "D3D", "Windows", and their respective logos and marks are registered trademarks of Microsoft Corporation in the United States and/or other countries.
-* **Nominative Fair Use**: All product names, logos, trademarks, game titles, and registered trademarks mentioned or referenced within this repository are the property of their respective owners. Any reference to these marks or names is done strictly for **identification, technical description, compatibility reporting, and nominative fair use** purposes. DXEX makes no claim of ownership or partnership with respect to any third-party intellectual property.
-
----
-
-## 👨‍💻 Author & Maintainer
-
-* **Author**: Developed and maintained by **Rohit Kumar**.
-* **Project**: DXEX (DirectX Extended).
-* **Discord**: [RohitDev on Discord](https://discord.gg/TyyDD3C7wQ)
-* **Patreon**: [RohitDev on Patreon](https://www.patreon.com/RohitDev)
-* **LinkTree**: [RohitDev on LinkTree](https://linktr.ee/rohitdev1)
-* **Feedback & Support**: Please use the [GitHub Issues](../../issues) tab for bug reports, logs, and compatibility testing feedback.
+*Not affiliated with or endorsed by Microsoft Corporation. DirectX, Direct3D, Windows, and all referenced game titles and marks belong to their respective owners.*
