@@ -1,7 +1,7 @@
 # DXEX — DirectX Extended
 
 [![Website](https://img.shields.io/badge/Website-dxex12.github.io-e0a84e.svg)](https://dxex12.github.io/)
-[![License: Proprietary / Closed Source](https://img.shields.io/badge/License-Proprietary%20%2F%20Closed%20Source-red.svg)](LICENSE)
+[![License: Closed Source](https://img.shields.io/badge/License-Closed%20Source-red.svg)](LICENSE)
 [![Status: Active Development](https://img.shields.io/badge/Status-Active%20Development-brightgreen.svg)](https://github.com/dxex12/dxex)
 [![Platform: Windows 10 / 11](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue.svg)](https://github.com/dxex12/dxex)
 [![Target API: Direct3D 12](https://img.shields.io/badge/Target%20API-Direct3D%2012-orange.svg)](https://github.com/dxex12/dxex)
