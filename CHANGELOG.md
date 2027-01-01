@@ -5,6 +5,31 @@ All notable changes to **DXEX** (DirectX Extended) will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.19.0] - 2027-01-01
+
+### Added
+- **New Games**:
+  - **D3D11**:
+    - *Tom Clancy's Ghost Recon Wildlands*
+    - *Days Gone*
+    - *Star Wars Jedi: Fallen Order*
+- **D3D9 Native Shader Conversion**: Added new native shader conversion path (`useDxilOnly` under `[dxex]`).
+- **Fallout 4 (D3D12)**: Added upscaling and Frame Generation support in D3D12.
+- **Unlocked FPS**: Unlocked FPS for *Fallout 4*, *Fallout: New Vegas*, *Skyrim Special Edition*, and *Skyrim Legendary Edition*.
+- **Configuration (`dxex.ini`)**:
+  - Added `[dxgi]` options section (`customDeviceId`, `customVendorId`, `customDeviceDesc`, `maxDeviceMemory`, `maxSharedMemory`, `maxFrameRate`, `syncInterval`, `hideNvidiaGpu`, `hideNvkGpu`, `hideAmdGpu`, `hideIntelGpu`, `enableHDR`, `enableDummyCompositionSwapchain`, `enableUe4Workarounds`).
+  - Added `defConstantsInCB` under `[d3d9]` (default `True`).
+  - Added `useDxilOnly`, `preserveBindingsAcrossPresent`, and `resolution` under `[dxex]`.
+
+### Fixed
+- **D3D9**: Fixed FPS drops.
+- Fixes for Frame Generation.
+
+### Deprecated
+- **D3D9**: Deprecated legacy DXBC shader conversion path and `dxbcSigner.dll` (DXBC will be removed in the next version).
+
+---
+
 ## [0.18.0] - 2026-12-23
 
 ### Remarks
