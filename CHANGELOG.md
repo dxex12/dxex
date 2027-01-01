@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixes for Frame Generation.
 
 ### Changed
-- **Crysis 1**: Separated *Crysis 1* engine fixes into a standalone mod.
+- **Crysis 1**: Separated *Crysis 1* engine fixes into a standalone mod (High VA fixes, DXGI redirection).
 
 ### Deprecated
 - **D3D9**: Deprecated legacy DXBC shader conversion path and `dxbcSigner.dll` (DXBC will be removed in the next version).
