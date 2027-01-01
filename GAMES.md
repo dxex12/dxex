@@ -9,9 +9,10 @@ This document tracks the games officially supported or under active development 
 | *Batman: Arkham Knight* | D3D11 |
 | *Batman: Arkham Origins* | D3D11 (32-bit) |
 | *Crysis* (*Crysis 1*) | D3D10 (64-bit) |
+| *Days Gone* | D3D11 |
 | *Dead Space 3* | D3D9 |
 | *Fallout 3* | D3D9 |
-| *Fallout 4* | D3D11 (64-bit) |
+| *Fallout 4* | D3D11 |
 | *Fallout: New Vegas* | D3D9 |
 | *Just Cause 4* | D3D11 |
 | *Metal Gear Solid V: The Phantom Pain* | D3D11 |
@@ -20,9 +21,11 @@ This document tracks the games officially supported or under active development 
 | *Resident Evil 6* | D3D9 |
 | *Resident Evil: Revelations* | D3D9 |
 | *Resident Evil: Revelations 2* | D3D9 |
-| *Skyrim Special Edition* | D3D11 (64-bit) |
+| *Star Wars Jedi: Fallen Order* | D3D11 |
 | *The Elder Scrolls IV: Oblivion* | D3D9 |
 | *The Elder Scrolls V: Skyrim (Legendary Edition)* | D3D9 |
+| *The Elder Scrolls V: Skyrim Special Edition* | D3D11 |
+| *Tom Clancy's Ghost Recon Wildlands* | D3D11 |
 
 ---
 
